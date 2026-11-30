@@ -2046,6 +2046,11 @@ hash = "3e57f9d6a15211f813a5ad2ceb9c7ec000509a43838e58a32cf06d31641ac1f6"
 metafile = true
 
 [[files]]
+file = "mods/distant-horizons.pw.toml"
+hash = "887ed2e25880009d1fac1c8522b10cda7da02e61962b17132f4777c2fd87a8a8"
+metafile = true
+
+[[files]]
 file = "mods/dont-punch-my-tacz-v0.5.2-1.20.1-forge.jar"
 hash = "c6a70b5e705f28ce673b227ba534855411d3d1233661f3f0c010e882341f2f11"
 
